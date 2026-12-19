@@ -1,0 +1,11 @@
+name = "leanmine"
+defaultTargets = ["leanmine"]
+
+[[lean_lib]]
+name = "LeanMine"
+
+[[lean_exe]]
+name = "leanmine"
+root = "Main"
+supportInterpreter = true
+

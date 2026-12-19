@@ -1,0 +1,352 @@
+{
+ "carleson": {
+  "group": "development",
+  "round": "v1/v2",
+  "repo": "fpvandoorn/carleson",
+  "src_dir": "Carleson",
+  "upstream_folders": [
+   "Carleson.ToMathlib"
+  ],
+  "keyword": "carleson",
+  "cutoff": "cf5e2782868a3e053d22b936e0c862c262952463",
+  "end": "67e67bf1f7b5a171a8bcb07b40669363a47e5e2c",
+  "toolchain": "v4.22.0-rc2",
+  "mathlib_rev": "fb81db9b3272fe1a876c07ff09214a03b5f4fdaf",
+  "note": "The paper's Carleson labels add an adjudication of 141 cases with their evidence. The pipeline computes the automatic labels only."
+ },
+ "pfr": {
+  "group": "development",
+  "round": "v1/v2",
+  "repo": "teorth/pfr",
+  "src_dir": "PFR",
+  "upstream_folders": [
+   "PFR.ForMathlib",
+   "PFR.Mathlib"
+  ],
+  "keyword": "\\bPFR\\b|Freiman",
+  "cutoff": "30d2b368c0e3e27e71dd368f875c6a2dab28b871",
+  "end": "33488bffbe72da5f8939701e89d1ccc0d6954ce6",
+  "toolchain": "v4.14.0-rc1",
+  "mathlib_rev": "88fac4fdcd3f426be4d972e0d3a7c78458e0bf01"
+ },
+ "ClassFieldTheory": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "kbuzzard/ClassFieldTheory",
+  "src_dir": "ClassFieldTheory",
+  "upstream_folders": [
+   "ClassFieldTheory.Mathlib"
+  ],
+  "keyword": "ClassFieldTheory|class field theory project",
+  "cutoff": "68eabb1ede13eff995703167e6fbc30c05f3719f",
+  "end": "f11a56b6c915addc6bab9f831cfca67c286e017e",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "d2965a4bb6fcdf827a079d7da0bcfb6d2780a259",
+  "n_theorems": 954,
+  "n_transfers": 55
+ },
+ "FLT": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "ImperialCollegeLondon/FLT",
+  "src_dir": "FLT",
+  "upstream_folders": [
+   "FLT.Mathlib"
+  ],
+  "keyword": "\\bFLT\\b|Fermat.?s Last Theorem project",
+  "cutoff": "29b463aa9fe506e8f4f20aec2e625324a23f705a",
+  "end": "9b206551518fab091d7c5170fece4e0f414646cc",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "a86aa1d39e71ea360aadc6539057c20557f9fdc0",
+  "n_theorems": 1484,
+  "n_transfers": 55
+ },
+ "LeanCamCombi": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "YaelDillies/LeanCamCombi",
+  "src_dir": "LeanCamCombi",
+  "upstream_folders": [
+   "LeanCamCombi.Mathlib"
+  ],
+  "keyword": "LeanCamCombi",
+  "cutoff": "487914a5e36b414ff8674d717a5473f1df693502",
+  "end": "367dbb28b05d294b43a02c47aefbb0f01f1a3c66",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "786ca91ad0b41b6ee048e3dcdd23cc71807fddbb",
+  "n_theorems": 141,
+  "n_transfers": 26
+ },
+ "LeanCondensed": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "dagurtomas/LeanCondensed",
+  "src_dir": "LeanCondensed",
+  "upstream_folders": [
+   "LeanCondensed.Mathlib"
+  ],
+  "keyword": "LeanCondensed",
+  "cutoff": "000998208e45f14ba8ca428960e045a94ba5f8e9",
+  "end": "339ecc99fdc4bdb68ef248c16da0148dce61a639",
+  "toolchain": "v4.23.0-rc2",
+  "mathlib_rev": "87bad3eb59d315b0cad61e2508d7228cf66e5cd1",
+  "n_theorems": 130,
+  "n_transfers": 19
+ },
+ "Matroid": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "apnelson1/Matroid",
+  "src_dir": "Matroid",
+  "upstream_folders": [
+   "Matroid.ForMathlib"
+  ],
+  "keyword": "apnelson1/Matroid|Matroid project|matroid repo",
+  "cutoff": "dfbccf2efcf7ac16d43110d28f1e5ed64a844202",
+  "end": "97c7487eec9864688cee3632e67f6d429b0a8910",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "57ecfb93a15bae545e316e8dc94e7b9d93dea473",
+  "n_theorems": 6381,
+  "n_transfers": 101
+ },
+ "SpherePacking": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "thefundamentaltheor3m/Sphere-Packing-Lean",
+  "src_dir": "SpherePacking",
+  "upstream_folders": [
+   "SpherePacking.ForMathlib",
+   "SpherePacking.Mathlib"
+  ],
+  "keyword": "sphere.?packing|SpherePacking",
+  "cutoff": "b03d308690930c4b410d2c232e6dab6e5d2c7196",
+  "end": "463b0a44bc6e3f2c7f6ce8d25f797b5671665578",
+  "toolchain": "v4.24.0",
+  "mathlib_rev": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "n_theorems": 961,
+  "n_transfers": 108
+ },
+ "Toric": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "YaelDillies/Toric",
+  "src_dir": "Toric",
+  "upstream_folders": [
+   "Toric.Mathlib"
+  ],
+  "keyword": "YaelDillies/Toric|Toric project|\\bToric repo",
+  "cutoff": "cf907260c330ea0819356c8212db4d9c586b6f11",
+  "end": "328ab4965e0af3caebc2eac2f89ae81149b157a3",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "a86aa1d39e71ea360aadc6539057c20557f9fdc0",
+  "n_theorems": 341,
+  "n_transfers": 77
+ },
+ "brownian-motion": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "RemyDegenne/brownian-motion",
+  "src_dir": "BrownianMotion",
+  "upstream_folders": [],
+  "keyword": "brownian.?motion",
+  "cutoff": "6a7a3141c6bc217484f635f3ab861316a37c0362",
+  "end": "8fd8dc52830cdd07cf9cc8eadd533e284425fa6f",
+  "toolchain": "v4.25.0",
+  "mathlib_rev": "1ccd71f89cbbd82ae7d097723ce1722ca7b01c33",
+  "n_theorems": 828,
+  "n_transfers": 186
+ },
+ "flt-regular": {
+  "group": "heldout-1",
+  "round": "v2",
+  "repo": "leanprover-community/flt-regular",
+  "src_dir": "FltRegular",
+  "upstream_folders": [],
+  "keyword": "flt.?regular",
+  "cutoff": "aa93e8add612fc9b1ea4e08fea685d4869777149",
+  "end": "e66a0cf8a2a9712c414788a98d1020fd8fa52d32",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "9970984141ca64ede2e403a8510c34951a489216",
+  "n_theorems": 318,
+  "n_transfers": 26
+ },
+ "brauergroup": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "whysoserioushah/brauergroup",
+  "src_dir": "BrauerGroup",
+  "upstream_folders": [
+   "BrauerGroup.Mathlib"
+  ],
+  "keyword": "whysoserioushah/brauergroup",
+  "cutoff": "7e9770e6fe3bf10590de3d82cd0890a1fdabed87",
+  "end": "6b89412a0735a61822039bb118ec881293448b9b",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "024965e52c9d046b6eed27ae542c15346b9dd04c",
+  "n_theorems": 657,
+  "n_transfers": 30
+ },
+ "cslib": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "leanprover/cslib",
+  "src_dir": "Cslib",
+  "upstream_folders": [],
+  "keyword": "leanprover/cslib",
+  "cutoff": "1000a8136da9ef6009b46cb0dc10252fe0ea44f0",
+  "end": "474b002d929efccc8256ace5a600d6955a7c8c9e",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "d5c9558e75342a10d6321e6a8c798a14f68ae23c",
+  "n_theorems": 821,
+  "n_transfers": 48
+ },
+ "groebner_proj": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "wuprover/groebner_proj",
+  "src_dir": "Groebner",
+  "upstream_folders": [],
+  "keyword": "wuprover/groebner_proj",
+  "cutoff": "30caf4fcc09ef959d8420aa08e2130e0b800dee0",
+  "end": "5ae0d42ebd6d9abd129c19c1e3720418eb590246",
+  "toolchain": "v4.24.0-rc1",
+  "mathlib_rev": "eed770a434957369c6262aa3fb1d6426419016d4",
+  "n_theorems": 95,
+  "n_transfers": 30
+ },
+ "lml": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "leanmachinelearning/lml",
+  "src_dir": "LeanBandits",
+  "upstream_folders": [
+   "LeanBandits.ForMathlib"
+  ],
+  "keyword": "leanmachinelearning/lml",
+  "cutoff": "f8d8a7b35c8df4de443f4f1749a9191525382f05",
+  "end": "859f9b0659861e7a9b66227c6a1a7dade324d6a8",
+  "toolchain": "v4.25.0-rc2",
+  "mathlib_rev": "21083832f383e338d7dc4d708dd328018610454e",
+  "n_theorems": 270,
+  "n_transfers": 21
+ },
+ "physlean": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "lean-phys-community/physlean",
+  "src_dir": "PhysLean",
+  "upstream_folders": [],
+  "keyword": "lean\\-phys\\-community/physlean",
+  "cutoff": "b47abf978783d8175b204626e27c639b9f5ef38d",
+  "end": "924dde1981d43eef02e759dc8b86788e4ce07fbf",
+  "toolchain": "v4.25.0",
+  "mathlib_rev": "1ccd71f89cbbd82ae7d097723ce1722ca7b01c33",
+  "n_theorems": 5453,
+  "n_transfers": 195
+ },
+ "sardmoreira": {
+  "group": "control-1",
+  "round": "v3",
+  "repo": "urkud/sardmoreira",
+  "src_dir": "SardMoreira",
+  "upstream_folders": [],
+  "keyword": "urkud/sardmoreira",
+  "cutoff": "50aa4798a6d6eec9c7fdf9abc0325168fea568e9",
+  "end": "2786449df1be8e744079aec91b2fdc7e9715264b",
+  "toolchain": "v4.26.0-rc2",
+  "mathlib_rev": "d5c9558e75342a10d6321e6a8c798a14f68ae23c",
+  "n_theorems": 170,
+  "n_transfers": 45
+ },
+ "a-formalization-of-borel-determinacy-in-lean": {
+  "group": "control-2",
+  "round": "v4",
+  "repo": "sven-manthe/a-formalization-of-borel-determinacy-in-lean",
+  "src_dir": "BorelDet",
+  "upstream_folders": [],
+  "keyword": "sven\\-manthe/a\\-formalization\\-of\\-borel\\-determinacy\\-in\\-lean",
+  "cutoff": "d963baa7e38b55917c64feda5fcfcf7116fa0940",
+  "end": "267694b2241ce1900123d6d9fa15bb4a0b42a603",
+  "toolchain": "v4.14.0-rc2",
+  "mathlib_rev": "238cb187bb518855c7150ac44faa919685eb682b",
+  "n_theorems": 1011,
+  "n_transfers": 55
+ },
+ "kolmogorov_extension4": {
+  "group": "control-2",
+  "round": "v4",
+  "repo": "sgouezel/kolmogorov_extension4",
+  "src_dir": "KolmogorovExtension4",
+  "upstream_folders": [],
+  "keyword": "sgouezel/kolmogorov_extension4",
+  "cutoff": "f8c553f73e031dc7c30f94fa16f8489d4b09a1b8",
+  "end": "b5dd836961cc28d15d38425b892e2a26b6882b4c",
+  "toolchain": "v4.13.0-rc3",
+  "mathlib_rev": "6a2ce9480a312b180ac91c687d6686c6479c398b",
+  "n_theorems": 311,
+  "n_transfers": 31
+ },
+ "lean-orbifolds": {
+  "group": "control-2",
+  "round": "v4",
+  "repo": "peabrainiac/lean-orbifolds",
+  "src_dir": "Orbifolds",
+  "upstream_folders": [
+   "Orbifolds.ForMathlib"
+  ],
+  "keyword": "peabrainiac/lean\\-orbifolds",
+  "cutoff": "0ec238c6bcfe2246b83337982b3235f156f1ec17",
+  "end": "db825e0c158cd90b087ead2b38e4a6606b2666e0",
+  "toolchain": "v4.14.0-rc2",
+  "mathlib_rev": "a0765bc86240ee47958747a26894d31065b049ed",
+  "n_theorems": 515,
+  "n_transfers": 79
+ },
+ "ray": {
+  "group": "control-2",
+  "round": "v4",
+  "repo": "girving/ray",
+  "src_dir": "Ray",
+  "upstream_folders": [],
+  "keyword": "girving/ray",
+  "cutoff": "d2d751b428750248c061fefd90916c6b0387522d",
+  "end": "54f88246fb9a35ebabd133599ccff1ccd8404212",
+  "toolchain": "v4.14.0-rc2",
+  "mathlib_rev": "62a2cc31bac6416736c17a57383a622c208f21cb",
+  "n_theorems": 1210,
+  "n_transfers": 44
+ },
+ "abc-exceptions": {
+  "group": "control-3",
+  "round": "programmed weights",
+  "repo": "b-mehta/abc-exceptions",
+  "src_dir": "ABCExceptions",
+  "upstream_folders": [
+   "ABCExceptions.ForMathlib",
+   "ABCExceptions.Mathlib"
+  ],
+  "keyword": "b\\-mehta/abc\\-exceptions",
+  "cutoff": "94de7b54ac93b590f621840e2f8b91c13aa2689f",
+  "end": "d8ace7bbaa232b2b3df40f1cbd8ff4b45eed16d3",
+  "toolchain": "v4.20.0-rc5",
+  "mathlib_rev": "ec35a548acb922c0093155ec2d73d1e618454872",
+  "n_theorems": 205,
+  "n_transfers": 26
+ },
+ "combinatorial-games": {
+  "group": "control-3",
+  "round": "programmed weights",
+  "repo": "vihdzp/combinatorial-games",
+  "src_dir": "CombinatorialGames",
+  "upstream_folders": [
+   "CombinatorialGames.Mathlib"
+  ],
+  "keyword": "vihdzp/combinatorial\\-games",
+  "cutoff": "c4586f5569576caa0ac0d33f631f3a243669d5e5",
+  "end": "21c742acdd3df234267ffd7f4a245ce5e83d9a98",
+  "toolchain": "v4.18.0-rc1",
+  "mathlib_rev": "6cd25d22eb5167aadcfc5b3ba983d8145751abad",
+  "n_theorems": 1156,
+  "n_transfers": 109
+ }
+}

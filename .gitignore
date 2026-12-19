@@ -1,0 +1,11 @@
+# Lake build output
+.lake/
+# pipeline default folders (clones, builds, tool builds, rankings, labels, scores)
+/work/
+/out/
+# Python
+__pycache__/
+*.pyc
+# editor and file-system files
+.DS_Store
+._*
