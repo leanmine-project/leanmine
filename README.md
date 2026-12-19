@@ -12,9 +12,6 @@ paper
 
 > Michael Alexander and Philipp Petersen. *Theorem Reuse and the Language of a Formalization.* 2026.
 
-The scripts, frozen protocols and results of the paper's experiments are archived separately:
-TODO-LINK.
-
 ## Requirements
 
 - [elan](https://github.com/leanprover/elan). The pipeline installs each project's Lean toolchain
